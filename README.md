@@ -1,6 +1,6 @@
-# VoiceCrashLab
+**1 Page Solution Pitch** - https://drive.google.com/file/d/1KEVXDreI4O_Ifbz6JrufHtwE3TZBtpSH/view?usp=drive_link
 
-**1 Page Pitch Report** - https://drive.google.com/file/d/1KEVXDreI4O_Ifbz6JrufHtwE3TZBtpSH/view?usp=drive_link
+# VoiceCrashLab
 
 **A crash-test lab for Indic voice agents.** It generates hard Hinglish calls for a voice agent, adds realistic noise, sends the audio to the agent as a black box, and scores what comes back, so you can see where the agent breaks and whether the likely cause is *hearing* or *reasoning*.
 
