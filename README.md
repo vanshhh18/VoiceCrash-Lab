@@ -1,5 +1,7 @@
 # VoiceCrashLab
 
+**1 Page Report** - https://drive.google.com/file/d/1KEVXDreI4O_Ifbz6JrufHtwE3TZBtpSH/view?usp=drive_link
+
 **A crash-test lab for Indic voice agents.** It generates hard Hinglish calls for a voice agent, adds realistic noise, sends the audio to the agent as a black box, and scores what comes back, so you can see where the agent breaks and whether the likely cause is *hearing* or *reasoning*.
 
 Built for the [Gnani AI Great Indian AI Internship Challenge](https://www.gnani.ai/internship) using Gnani's **Timbre** and **Prisma**, with a Groq-hosted LLM for scenario generation and judging.
