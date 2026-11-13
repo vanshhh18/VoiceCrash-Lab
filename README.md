@@ -10,7 +10,7 @@ VoiceCrashLab generates challenging Hinglish conversations, introduces realistic
 
 Built for the [Gnani AI Great Indian AI Internship Challenge](https://www.gnani.ai/internship) using Gnani's **Timbre** and **Prisma**, with Groq-hosted LLMs for scenario generation, evaluation, and improvement suggestions.
 
-🎥 **[Watch the Demo](https://lnkd.in/p/gRUvHzpG)**
+🎥 **[Watch the Demo](https://drive.google.com/file/d/1jGtK9LJswZqX2aSEm99hgfIpqeF_9eAd/view?usp=drive_link)**
 
 ---
 
