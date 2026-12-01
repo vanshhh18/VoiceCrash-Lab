@@ -4,11 +4,6 @@ __pycache__/
 *.py[cod]
 .env
 .pytest_cache/
-data/recordings/
-data/attacked/
-data/manifests/
-data/benchmarks/
-data/results/
+*.log
 data/
-tests
 Milestones
